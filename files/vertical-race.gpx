@@ -56,16 +56,23 @@
 <trkpt lat="49.317533" lon="-114.429676"><ele>1846</ele></trkpt>
 <trkpt lat="49.317624" lon="-114.429837"><ele>1846</ele></trkpt>
 <trkpt lat="49.317652" lon="-114.430073"><ele>1870</ele></trkpt>
-<trkpt lat="49.317442" lon="-114.430138"><ele>1857</ele></trkpt>
-<trkpt lat="49.317232" lon="-114.430202"><ele>1857</ele></trkpt>
-<trkpt lat="49.31705" lon="-114.430345"><ele>1857</ele></trkpt>
-<trkpt lat="49.316869" lon="-114.430488"><ele>1857</ele></trkpt>
-<trkpt lat="49.316687" lon="-114.430631"><ele>1857</ele></trkpt>
-<trkpt lat="49.316517" lon="-114.430892"><ele>1899</ele></trkpt>
-<trkpt lat="49.316347" lon="-114.431153"><ele>1899</ele></trkpt>
-<trkpt lat="49.316176" lon="-114.431414"><ele>1899</ele></trkpt>
-<trkpt lat="49.316006" lon="-114.431675"><ele>1916</ele></trkpt>
-<trkpt lat="49.315836" lon="-114.431936"><ele>1916</ele></trkpt>
-<trkpt lat="49.315666" lon="-114.432197"><ele>1931</ele></trkpt>
+<trkpt lat="49.317424" lon="-114.430116"><ele>1857</ele></trkpt>
+<trkpt lat="49.317195" lon="-114.430159"><ele>1857</ele></trkpt>
+<trkpt lat="49.316967" lon="-114.430202"><ele>1857</ele></trkpt>
+<trkpt lat="49.316777" lon="-114.430249"><ele>1857</ele></trkpt>
+<trkpt lat="49.316587" lon="-114.430296"><ele>1872</ele></trkpt>
+<trkpt lat="49.316429" lon="-114.430305"><ele>1872</ele></trkpt>
+<trkpt lat="49.316271" lon="-114.430314"><ele>1872</ele></trkpt>
+<trkpt lat="49.316007" lon="-114.430231"><ele>1872</ele></trkpt>
+<trkpt lat="49.315743" lon="-114.430148"><ele>1893</ele></trkpt>
+<trkpt lat="49.315575" lon="-114.430252"><ele>1893</ele></trkpt>
+<trkpt lat="49.315407" lon="-114.430355"><ele>1893</ele></trkpt>
+<trkpt lat="49.315239" lon="-114.430459"><ele>1893</ele></trkpt>
+<trkpt lat="49.315123" lon="-114.430759"><ele>1893</ele></trkpt>
+<trkpt lat="49.315008" lon="-114.43106"><ele>1922</ele></trkpt>
+<trkpt lat="49.315099" lon="-114.431318"><ele>1922</ele></trkpt>
+<trkpt lat="49.31519" lon="-114.431575"><ele>1922</ele></trkpt>
+<trkpt lat="49.315316" lon="-114.431918"><ele>1931</ele></trkpt>
+<trkpt lat="49.315442" lon="-114.432262"><ele>1931</ele></trkpt>
 </trkseg></trk>
 </gpx>
